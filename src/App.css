@@ -25,3 +25,10 @@ button{
   cursor: pointer;
   border-radius: 10px;
 }
+.bg{
+  background-color: bisque;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: ease-in-out;
+  transition: 1s;
+}
