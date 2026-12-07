@@ -13,6 +13,7 @@ const Countries = ({countriesPromise}) => {
             <div>
                 <h1>Total Countries Length : {countries.length}</h1>
                 <h2>Visited Country Counted : {visitedCountry.length}</h2>
+               
             </div>
             <div className='countries'>
                 {
